@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt - br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasa & Pão Hamburgueria</title>
+</head>
+<body>
+
+    <h1>Seja bem-vindo à nossa hamburgueria!</h1>
+    <p>Brasa & Pão Hamburgueria, onde cada detalhe é pensado para oferecer uma experiência única. 
+    <br>Trabalhamos com ingredientes selecionados, carnes suculentas e pães fresquinhos, preparados diariamente para garantir sabor e qualidade em cada mordida. 
+    <br> Aqui, tradição e criatividade se encontram. Do clássico irresistível aos sabores mais ousados, nosso cardápio foi criado para agradar todos os paladares. Além disso, nosso ambiente acolhedor é perfeito para reunir amigos, família ou simplesmente curtir um bom momento acompanhado de um hambúrguer incrível.
+    <br>Mais do que uma refeição, oferecemos uma experiência. Venha descobrir o verdadeiro sabor de um hambúrguer feito com paixão.</p>
+
+<img src="img.hamburgueria/burguer2.jpg" alt="">
+
+<table>
+  <thead>
+    <tr>
+      <th>Hambúrguer</th>
+      <th>Descrição</th>
+      <th>Preço (R$)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hambúrguer Clássico</td>
+      <td>Carne, queijo, alface e tomate</td>
+      <td>18,90</td>
+    </tr>
+    <tr>
+      <td>Cheeseburger Duplo</td>
+      <td>Dois hambúrgueres com queijo</td>
+      <td>24,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer com Bacon</td>
+      <td>Carne, queijo e bacon crocante</td>
+      <td>22,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer com Molho BBQ</td>
+      <td>Carne com molho barbecue especial</td>
+      <td>23,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer com Ovo</td>
+      <td>Carne, queijo e ovo</td>
+      <td>21,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer Vegetariano</td>
+      <td>Hambúrguer à base de vegetais</td>
+      <td>20,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer Vegano</td>
+      <td>100% vegetal, sem ingredientes de origem animal</td>
+      <td>22,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer de Frango Crocante</td>
+      <td>Frango empanado e crocante</td>
+      <td>21,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer de Frango Grelhado</td>
+      <td>Peito de frango grelhado</td>
+      <td>20,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer Gourmet</td>
+      <td>Queijos especiais e molhos artesanais</td>
+      <td>27,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer Picante</td>
+      <td>Carne com tempero apimentado</td>
+      <td>22,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer com Onion Rings</td>
+      <td>Carne com anéis de cebola crocantes</td>
+      <td>23,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer de Costela</td>
+      <td>Carne de costela desfiada</td>
+      <td>26,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer com Cogumelos</td>
+      <td>Carne com cogumelos salteados</td>
+      <td>24,90</td>
+    </tr>
+    <tr>
+      <td>Hambúrguer Mexicano</td>
+      <td>Guacamole, pimenta e nachos</td>
+      <td>25,90</td>
+    </tr>
+  </tbody>
+</table>
+
+<form>
+  <h2>Faça seu Pedido</h2>
+
+  <label for="nome">Nome:</label><br>
+  <input type="text" id="nome" name="nome" required><br><br>
+
+  <label for="telefone">Telefone:</label><br>
+  <input type="tel" id="telefone" name="telefone" required><br><br>
+
+  <label for="hamburguer">Escolha seu Hambúrguer:</label><br>
+  <select id="hamburguer" name="hamburguer" required>
+    <option value="">Selecione</option>
+    <option>Hambúrguer Clássico</option>
+    <option>Cheeseburger Duplo</option>
+    <option>Hambúrguer com Bacon</option>
+    <option>Hambúrguer com Molho BBQ</option>
+    <option>Hambúrguer com Ovo</option>
+    <option>Hambúrguer Vegetariano</option>
+    <option>Hambúrguer Vegano</option>
+    <option>Hambúrguer de Frango Crocante</option>
+    <option>Hambúrguer de Frango Grelhado</option>
+    <option>Hambúrguer Gourmet</option>
+    <option>Hambúrguer Picante</option>
+    <option>Hambúrguer com Onion Rings</option>
+    <option>Hambúrguer de Costela</option>
+    <option>Hambúrguer com Cogumelos</option>
+    <option>Hambúrguer Mexicano</option>
+  </select><br><br>
+
+  <label for="quantidade">Quantidade:</label><br>
+  <input type="number" id="quantidade" name="quantidade" min="1" value="1"><br><br>
+
+  <label for="observacoes">Observações:</label><br>
+  <textarea id="observacoes" name="observacoes" placeholder="Ex: sem cebola, ponto da carne, etc."></textarea><br><br>
+
+  <label for="pagamento">Forma de Pagamento:</label><br>
+  <select id="pagamento" name="pagamento" required>
+    <option value="">Selecione</option>
+    <option>Dinheiro</option>
+    <option>Cartão de Crédito</option>
+    <option>Cartão de Débito</option>
+    <option>Pix</option>
+  </select><br><br>
+
+  <button type="submit">Enviar Pedido</button>
+</form>
+
+
+</body>
+</html>
